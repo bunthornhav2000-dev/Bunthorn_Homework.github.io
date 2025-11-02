@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .div1{
+        margin-top: 50px;
+    }
+    .btn1{
+        font-family:'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: blue;
+        border: none;
+        outline: 1px solid blue;
+        border-radius: 5px;
+        text-align: center;
+        padding: 5px 8px;
+        margin:0px 5px;
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+    .btn1:hover{
+        transform: scale(1.2);
+        background-color: white;
+        color: blue;
+    }
+    .btn2{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: gray;
+        border: none;
+        border-radius: 5px;
+        outline: 1px solid gray;
+        text-align:center;
+        padding: 5px 8px;
+        margin:0px 5px;
+        cursor:no-drop;
+        transition: all 0.2s;
+    }
+    .btn2:hover{
+        background-color: transparent;
+        color: gray;
+        transform: rotate(50deg);
+    }
+    .btn3{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: green;
+        border:none;
+        border-radius: 5px;
+        outline: 1px solid green;
+        text-align: center;
+        padding: 5px 8px;
+        margin: 0px 5px;
+        cursor: move;
+        transition: all 0.4s;
+    }
+    .btn3:hover{
+        color: green;
+        transform:scale(1.25);
+    }
+    .btn4{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: red;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        outline: 1px solid red;
+        text-align: center;
+        padding: 5px 8px;
+        margin:0px 5px;
+        cursor:cell;
+        transition: all 0.4s;
+    }
+    .btn4:hover{
+        background-color: transparent;
+        color: red;
+        transform: rotate(30deg);
+    }
+    .btn5{
+        font-family:'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: gold;
+        border: none;
+        border-radius: 5px;
+        outline: 1px solid gold;
+        text-align: center;
+        padding: 5px 8px;
+        margin:0px 5px;
+        transition: all 0.1s;
+        cursor:grabbing;
+    }
+    .btn5:hover{
+        background-color: transparent;
+        color: gold;
+        transform: scale(1.3);
+    }
+    .btn6{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: aqua;
+        border:none;
+        border-radius: 5px;
+        outline: 1px solid aqua;
+        cursor:crosshair;
+        padding: 5px 8px 5px 8px;   
+        margin: 0px 5px;
+        transition: all 0.3s;
+    }
+    .btn6:hover{
+        background-color: transparent;
+        color: aqua;
+        transform: rotate(50deg);
+    }
+    .btn7{
+        font-family:'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: aliceblue ;
+        border: none;
+        border-radius: 5px;
+        cursor: e-resize;
+        outline: 1px solid ;
+        padding: 5px 8px;
+        margin: 0px 5px;
+        transition: all 0.35s;
+    }
+    .btn7:hover{
+        background-color: transparent;
+        color:deeppink;
+        outline:1px solid deeppink;
+        transform: scale(1.2);
+    }
+    .btn8{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: transparent;
+        color: black;
+        border: none;
+        border-radius: 5px;
+        outline: 1px solid black;
+        padding: 5px 8px;
+        margin-left: 5px;
+        cursor:n-resize;
+        transition: all 0.5s;
+    }
+    .btn8:hover{
+        color: black;
+        transform: rotate(90deg);
+    }
+
+    .div2{
+        margin-top: 50px;
+    }
+    .btn9{
+        background-color: blue;
+        color: white;
+        border: none;
+        outline: auto;
+        border-radius: 5px;
+        text-align: center;
+        padding: 6px 8px;
+        margin:0px 5px;
+        cursor: pointer;
+        transition: all 0.4s;
+    }
+    .btn9:hover{
+        transform: scale(1.3);
+        background-color: white;
+        color: blue;
+        outline: 1px solid blue;
+    }
+    .btn10{
+        background-color: gray;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        outline: auto;
+        text-align:center;
+        padding: 6px 8px;
+        margin:0px 5px;
+        cursor:no-drop;
+        transition:all 0.5s;
+    }
+    .btn10:hover{
+        background-color: transparent;
+        color: gray;
+        outline: 1px solid gray;
+        transform: scale(1.3);
+    }
+    .btn11{
+        background-color: green;
+        color: white;
+        border:none;
+        border-radius: 5px;
+        outline: auto;
+        text-align: center;
+        padding: 6px 8px;
+        margin: 0px 5px;
+        cursor: pointer;
+        transition: all 0.4s;
+    }
+    .btn11:hover{
+        background-color: transparent;
+        color: green;
+        outline:1px solid green;
+        transform:scale(1.3);
+    }
+    .btn12{
+        background-color: red;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        outline: auto;
+        text-align: center;
+        padding: 6px 8px;
+        margin: 0px 5px;
+        cursor: pointer;
+        transition: all 0.4s;
+    }
+    .btn12:hover{
+        background-color: transparent;
+        color: red;
+        transform: scale(1.3);
+        outline: 1px solid red;
+    }
+    .btn13{
+        font-family:'Times New Roman', Times, serif;
+        background-color: gold;
+        color: black;
+        border: none;
+        border-radius: 5px;
+        outline: 1px solid gold;
+        text-align: center;
+        padding: 6px 8px;
+        margin: 0px 5px;
+        transition: all 0.5s;
+        cursor: pointer;
+    }
+    .btn13:hover{
+        background-color: transparent;
+        color: black;
+        outline: 1px solid gold;
+        transform: rotate(45deg);
+    }
+    .btn14{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: aqua;
+        color: black;
+        border:none;
+        border-radius: 5px;
+        outline:1px solid aqua;
+        cursor:pointer;
+        padding: 5px 8px 5px 8px;   
+        margin: 0px 5px;
+        transition: all 0.5s;
+    }
+    .btn14:hover{
+        background-color: transparent;
+        color: black;
+        transform: rotate(45deg);
+    }
+    .btn15{
+        font-family:'Times New Roman', Times, serif;
+        background-color: azure;
+        color: black ;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        outline:1px solid azure;
+        padding: 5px 8px;
+        margin: 0px 5px;
+        transition: all 0.35s;
+    }
+    .btn15:hover{
+        background-color: transparent;
+        color: black;
+        outline: 1px solid black;
+        transform: rotate(45deg);
+    }
+    .btn16{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        outline:1px solid black;
+        padding: 5px 8px;
+        margin-left: 5px;
+        cursor: pointer;
+        transition: all 0.5s;
+    }
+    .btn16:hover{
+        background-color: transparent;
+        color: purple;
+        outline: 1px solid purple;
+        transform: rotate(45deg);
+    }
+</style>
+<body>
+    <div class="div1">
+        <button class="btn1">Primary</button>
+        <button class="btn2">Secondary</button>
+        <button class="btn3">Success</button>
+        <button class="btn4">Danger</button>
+        <button class="btn5">Warning</button>
+        <button class="btn6">Info</button>
+        <button class="btn7">Light</button>
+        <button class="btn8">Dark</button>
+    </div>
+    <br>
+    <div class="div2">
+        <button class="btn9">Primary</button>
+        <button class="btn10">Secondary</button>
+        <button class="btn11">Success</button>
+        <button class="btn12">Danger</button>
+        <button class="btn13">Warning</button>
+        <button class="btn14">Info</button>
+        <button class="btn15">Light</button>
+        <button class="btn16">Dark</button>
+    </div>
+</body>
+</html>
